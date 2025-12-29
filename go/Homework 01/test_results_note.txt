@@ -1,0 +1,85 @@
+Homework 01 - Test Results
+
+All functions in homework01.go have been successfully implemented and tested.
+
+Terminal Output:
+PS C:\Users\Administrator\Desktop\MetaNodeAcademy\go\Homework 01> go test -v
+=== RUN   TestSingleNumber
+=== RUN   TestSingleNumber/Example_1
+=== RUN   TestSingleNumber/Example_2
+=== RUN   TestSingleNumber/Example_3
+--- PASS: TestSingleNumber (0.00s)
+    --- PASS: TestSingleNumber/Example_1 (0.00s)
+    --- PASS: TestSingleNumber/Example_2 (0.00s)
+    --- PASS: TestSingleNumber/Example_3 (0.00s)
+=== RUN   TestIsPalindrome
+=== RUN   TestIsPalindrome/Example_1
+=== RUN   TestIsPalindrome/Example_2
+=== RUN   TestIsPalindrome/Example_3
+=== RUN   TestIsPalindrome/Example_4
+--- PASS: TestIsPalindrome (0.00s)
+    --- PASS: TestIsPalindrome/Example_1 (0.00s)
+    --- PASS: TestIsPalindrome/Example_2 (0.00s)
+    --- PASS: TestIsPalindrome/Example_3 (0.00s)
+    --- PASS: TestIsPalindrome/Example_4 (0.00s)
+=== RUN   TestIsValid
+=== RUN   TestIsValid/Example_1
+=== RUN   TestIsValid/Example_2
+=== RUN   TestIsValid/Example_3
+=== RUN   TestIsValid/Example_4
+=== RUN   TestIsValid/Example_5
+--- PASS: TestIsValid (0.00s)
+    --- PASS: TestIsValid/Example_1 (0.00s)
+    --- PASS: TestIsValid/Example_2 (0.00s)
+    --- PASS: TestIsValid/Example_3 (0.00s)
+    --- PASS: TestIsValid/Example_4 (0.00s)
+    --- PASS: TestIsValid/Example_5 (0.00s)
+=== RUN   TestLongestCommonPrefix
+=== RUN   TestLongestCommonPrefix/Example_1
+=== RUN   TestLongestCommonPrefix/Example_2
+=== RUN   TestLongestCommonPrefix/Example_3
+--- PASS: TestLongestCommonPrefix (0.00s)
+    --- PASS: TestLongestCommonPrefix/Example_1 (0.00s)
+    --- PASS: TestLongestCommonPrefix/Example_2 (0.00s)
+    --- PASS: TestLongestCommonPrefix/Example_3 (0.00s)
+=== RUN   TestPlusOne
+=== RUN   TestPlusOne/Example_1
+=== RUN   TestPlusOne/Example_2
+=== RUN   TestPlusOne/Example_3
+=== RUN   TestPlusOne/Example_4
+--- PASS: TestPlusOne (0.00s)
+    --- PASS: TestPlusOne/Example_1 (0.00s)
+    --- PASS: TestPlusOne/Example_2 (0.00s)
+    --- PASS: TestPlusOne/Example_3 (0.00s)
+    --- PASS: TestPlusOne/Example_4 (0.00s)
+=== RUN   TestRemoveDuplicates
+=== RUN   TestRemoveDuplicates/Example_1
+=== RUN   TestRemoveDuplicates/Example_2
+--- PASS: TestRemoveDuplicates (0.00s)
+    --- PASS: TestRemoveDuplicates/Example_1 (0.00s)
+    --- PASS: TestRemoveDuplicates/Example_2 (0.00s)
+=== RUN   TestMerge
+=== RUN   TestMerge/Example_1
+=== RUN   TestMerge/Example_2
+--- PASS: TestMerge (0.00s)
+    --- PASS: TestMerge/Example_1 (0.00s)
+    --- PASS: TestMerge/Example_2 (0.00s)
+=== RUN   TestTwoSum
+=== RUN   TestTwoSum/Example_1
+=== RUN   TestTwoSum/Example_2
+=== RUN   TestTwoSum/Example_3
+--- PASS: TestTwoSum (0.01s)
+    --- PASS: TestTwoSum/Example_1 (0.00s)
+    --- PASS: TestTwoSum/Example_2 (0.00s)
+    --- PASS: TestTwoSum/Example_3 (0.00s)
+PASS
+
+---------------------------------------------------
+Total Questions: 8
+Passed: 8
+Failed: 0
+Score: 100.00%
+---------------------------------------------------
+ok      homework01      0.303s
+
+All 8 functions passed their tests with a perfect score of 100%.
